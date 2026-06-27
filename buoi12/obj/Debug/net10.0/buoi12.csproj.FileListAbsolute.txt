@@ -1,0 +1,14 @@
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\bin\Debug\net10.0\buoi12.exe
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\bin\Debug\net10.0\buoi12.deps.json
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\bin\Debug\net10.0\buoi12.runtimeconfig.json
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\bin\Debug\net10.0\buoi12.dll
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\bin\Debug\net10.0\buoi12.pdb
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.GeneratedMSBuildEditorConfig.editorconfig
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.AssemblyInfoInputs.cache
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.AssemblyInfo.cs
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.csproj.CoreCompileInputs.cache
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.dll
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\refint\buoi12.dll
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.pdb
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\buoi12.genruntimeconfig.cache
+D:\CyberSoft\Lession\Buoi12-OOP4\buoi12\obj\Debug\net10.0\ref\buoi12.dll

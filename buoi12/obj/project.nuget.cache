@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "1oz1ZaSA2FA=",
+  "success": true,
+  "projectFilePath": "D:\\CyberSoft\\Lession\\Buoi12-OOP4\\buoi12\\buoi12.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\10.0.9\\microsoft.extensions.dependencyinjection.10.0.9.nupkg.sha512",
+    "C:\\Users\\Admin\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.9\\microsoft.extensions.dependencyinjection.abstractions.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
